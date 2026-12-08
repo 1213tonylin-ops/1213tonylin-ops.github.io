@@ -104,6 +104,7 @@ h2 {
   letter-spacing: -0.035em;
   line-height: 1.15;
 }
+#manuscripts-heading { --accent: #b64b00; }
 h2::before {
   content: "";
   display: block;
@@ -120,7 +121,7 @@ h2::before {
   align-items: center;
   gap: 1rem;
   border-bottom: 0;
-  color: var(--teal);
+  color: #b12632;
 }
 .text-divider::before,
 .text-divider::after {
