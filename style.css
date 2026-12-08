@@ -115,6 +115,20 @@ h2::before {
 }
 .paper-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
 .paper-list li { padding-block: 1.1rem; border-bottom: 1px solid #dddae7; }
+.paper-list li:has(+ .text-divider) { border-bottom: 0; }
+.paper-list .text-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 0;
+  color: var(--teal);
+}
+.text-divider::before,
+.text-divider::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid currentColor;
+}
 h3 {
   font-size: clamp(1.16rem, 1.7vw, 1.4rem);
   line-height: 1.3;
