@@ -97,7 +97,6 @@ section {
   padding-top: clamp(2.25rem, 5vw, 4.5rem);
   scroll-margin-top: 1.5rem;
 }
-#manuscripts { --accent: var(--violet); --rule: #d2c4e9; }
 h2 {
   color: var(--accent);
   font-size: clamp(1.75rem, 3vw, 2.5rem);
@@ -135,6 +134,7 @@ h3 {
   letter-spacing: -0.015em;
   margin-bottom: 0.25rem;
 }
+.paper-list h3 a { color: inherit; }
 .paper-list p { color: var(--secondary); }
 .paper-list em { color: var(--accent); }
 .paper-note { margin-top: 0.2rem; font-size: 0.95em; }
