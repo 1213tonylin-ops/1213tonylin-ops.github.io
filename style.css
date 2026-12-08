@@ -6,6 +6,7 @@
   --apricot: #ffc28e;
   --violet: #5f369b;
   --teal: #006e66;
+  --accent: var(--teal);
   --serif: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-family: var(--serif);
@@ -41,17 +42,17 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
   background: #000;
 }
 
-.hero a { color: inherit; }
+.profile a { color: inherit; }
 .hero ::selection { color: var(--midnight); background: white; }
 nav, .profiles { display: flex; flex-wrap: wrap; align-items: center; }
 nav {
   gap: 1.75rem;
   padding-block: 1.15rem;
   border-bottom: 1px solid #ffffff35;
-  font: 500 0.9375rem/1.5 var(--sans);
+  font: 700 1.1875rem/1.5 var(--sans);
 }
 
-nav a { text-decoration: none; }
+nav a { color: var(--accent); text-decoration: none; }
 nav a::before {
   content: "";
   display: inline-block;
@@ -88,7 +89,6 @@ h1 {
 
 main { padding-bottom: clamp(3rem, 7vw, 6rem); }
 section {
-  --accent: var(--teal);
   --rule: #b1d8d2;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
@@ -104,8 +104,8 @@ h2 {
   letter-spacing: -0.035em;
   line-height: 1.15;
 }
-#manuscripts-heading { --accent: #b64b00; }
-#service-heading { --accent: #235cbd; }
+nav a[href="#manuscripts"], #manuscripts-heading { --accent: #b64b00; }
+nav a[href="#service"], #service-heading { --accent: #235cbd; }
 h2::before {
   content: "";
   display: block;
