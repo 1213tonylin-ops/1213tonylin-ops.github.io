@@ -3,9 +3,7 @@
   --ink: #252443;
   --secondary: #524f68;
   --midnight: #19183d;
-  --mint: #8aecd0;
   --apricot: #ffc28e;
-  --periwinkle: #bfc5ff;
   --violet: #5f369b;
   --teal: #006e66;
   --serif: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
@@ -39,13 +37,12 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 }
 
 .hero {
-  color: #f8f7ff;
-  background: radial-gradient(ellipse at 84% 72%, #302958 0%, transparent 50%),
-              linear-gradient(112deg, #171832, #201c43 70%, #262349);
-  border-bottom: 4px solid;
-  border-image: linear-gradient(90deg, var(--mint), var(--periwinkle) 47%, var(--apricot)) 1;
+  color: white;
+  background: var(--midnight);
 }
 
+.hero a { color: inherit; }
+.hero ::selection { color: var(--midnight); background: white; }
 .hero-inner { position: relative; }
 nav, .profiles { display: flex; flex-wrap: wrap; align-items: center; }
 nav {
@@ -55,7 +52,7 @@ nav {
   font: 500 0.9375rem/1.5 var(--sans);
 }
 
-nav a { color: #f8f7ff; text-decoration: none; }
+nav a { text-decoration: none; }
 nav a::before {
   content: "";
   display: inline-block;
@@ -63,9 +60,8 @@ nav a::before {
   height: 0.48rem;
   margin-inline-end: 0.55rem;
   border-radius: 50%;
-  background: var(--mint);
+  background: currentColor;
 }
-nav a[href="#manuscripts"]::before { background: var(--apricot); }
 nav a:hover { text-decoration: underline; }
 
 .intro {
@@ -75,7 +71,13 @@ nav a:hover { text-decoration: underline; }
   gap: clamp(1rem, 3vw, 3rem);
   padding-block: clamp(2.1rem, 4.2vw, 4rem);
 }
-.orbits { display: block; width: 100%; height: auto; pointer-events: none; }
+.orbits {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: brightness(0) invert(1);
+  pointer-events: none;
+}
 h1 {
   font-size: clamp(2.5rem, 5.4vw, 4.75rem);
   letter-spacing: -0.045em;
@@ -83,25 +85,18 @@ h1 {
   line-height: 1.1;
   margin-block-end: 1.2rem;
 }
-h1 span { color: var(--apricot); }
-.profile { color: #eeedf7; }
 .profile p + p { margin-top: 0.65rem; }
-.profile a { color: var(--mint); }
-.profile strong { color: #fff; }
 .profiles { gap: 0.65rem; }
 .profile .profiles { margin-top: 1.25rem; }
 .profiles a {
   display: inline-block;
+  border: 1px solid rgb(255 255 255 / 65%);
   border-radius: 0.35rem;
   padding: 0.45rem 0.9rem;
-  color: var(--midnight);
-  background: var(--mint);
   font: 600 0.9rem/1.5 var(--sans);
   text-decoration: none;
 }
-.profiles a + a { background: var(--periwinkle); }
-.profiles a:hover { text-decoration: underline; }
-.profiles a:focus-visible { outline-color: white; }
+.profiles a:hover { background: rgb(255 255 255 / 10%); text-decoration: underline; }
 
 main { padding-bottom: clamp(3rem, 7vw, 6rem); }
 section {
